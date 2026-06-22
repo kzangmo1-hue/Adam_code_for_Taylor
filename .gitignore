@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/cyl10_bfield_xyz.dat
+data/mesh.0001.h5
